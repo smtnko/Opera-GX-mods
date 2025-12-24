@@ -1,0 +1,179 @@
+{
+    "name": "Z.A.T.O.",
+    "description": "I Love The World And Everything In It.",
+    "developer": {
+        "name": "Smetanko"
+    },
+    "icons": {
+        "512": "icon_512.png"
+    },
+    "manifest_version": 3,
+    "mod": {
+        "license": "license.txt",
+        "payload": {
+            "app_icon": [ {
+            "id": "0",
+            "name": "Milk",
+            "path": "app_icon/app_icon1.png"
+            } ],
+            "background_music": [
+                {
+                    "id": "0",
+                    "name": "Milk",
+                    "tracks": [
+                        "music/track_1.mp3"
+                    ]
+                }
+            ],
+            "browser_sounds": [
+                {
+                    "id": "0",
+                    "name": "Milk",
+                    "sounds" : {
+                        "CLICK": [
+                            "sound/click.mp3"
+                        ],
+                        "FEATURE_SWITCH_OFF": [
+                            "sound/feature_switch_off.mp3"
+                        ],
+                        "FEATURE_SWITCH_ON": [
+                            "sound/feature_switch_on.mp3"
+                        ],
+                        "HOVER": [
+                            "sound/hover.mp3"
+                        ],
+                        "HOVER_UP": [
+                            "sound/hover.mp3"
+                        ],
+                        "IMPORTANT_CLICK": [
+                            "sound/important_click.mp3"
+                        ],
+                        "LEVEL_UPGRADE": [
+                            "sound/level_upgrade.mp3"
+                        ],
+                        "LIMITER_OFF": [
+                            "sound/limiter_off.mp3"
+                        ],
+                        "LIMITER_ON": [
+                            "sound/limiter_on.mp3"
+                        ],
+                        "SWITCH_TOGGLE": [
+                            "sound/switch.mp3"
+                        ],
+                        "TAB_CLOSE": [
+                            "sound/close_tab.mp3"
+                        ],
+                        "TAB_INSERT": [
+                            "sound/new_tab.mp3"
+                        ],
+                        "TAB_SLASH": [
+                            "sound/tab_slash.mp3"
+                        ] }
+                }
+            ],
+            "keyboard_sounds": [
+                {
+                    "id": "0",
+                    "name": "Milk",
+                    "sounds": {
+                        "TYPING_BACKSPACE": [
+                            "keyboard/backspace_1.wav",
+                            "keyboard/backspace_2.wav",
+                            "keyboard/backspace_3.wav",
+                            "keyboard/backspace_4.wav"
+                        ],
+                        "TYPING_ENTER": [
+                            "keyboard/enter.wav"
+                        ],
+                        "TYPING_LETTER": [
+                            "keyboard/letter_1.wav",
+                            "keyboard/letter_2.wav",
+                            "keyboard/letter_3.wav",
+                            "keyboard/letter_4.wav",
+                            "keyboard/letter_5.wav",
+                            "keyboard/letter_6.wav",
+                            "keyboard/letter_7.wav"
+                        ],
+                        "TYPING_SPACE": [
+                            "keyboard/space_1.wav",
+                            "keyboard/space_2.wav",
+                            "keyboard/space_3.wav",
+                            "keyboard/space_4.wav"
+                        ] }
+                }
+            ],
+            "theme": [
+                {
+                    "id": "0",
+                    "name": "Milk",
+                    "dark": {
+                        "gx_accent": {
+                            "h": 24,
+                            "s": 70,
+                            "l": 65
+                        },
+                        "gx_secondary_base": {
+                            "h": 30,
+                            "s": 100,
+                            "l": 4
+                        }
+                    },
+                    "light": {
+                        "gx_accent": {
+                            "h": 30,
+                            "s": 100,
+                            "l": 4
+                        },
+                        "gx_secondary_base": {
+                            "h": 24,
+                            "s": 70,
+                            "l": 65
+                        }
+                    }
+                }
+            ],
+            "wallpaper": [
+                {
+                    "id": "0",
+                    "name": "Milk",
+                    "dark": {
+                        "image": "wallpaper/video.webm",
+                        "first_frame": "wallpaper/first_frame.jpg",
+                        "text_color": "#FFFFFF",
+                        "text_shadow": "#0B000E"
+                    },
+                    "light": {
+                        "image": "wallpaper/video.webm",
+                        "first_frame": "wallpaper/first_frame.jpg",
+                        "text_color": "#FFFFFF",
+                        "text_shadow": "#0B000E"
+                    }
+                }
+            ],
+         "cursors": [ {
+            "id": "cursors_0",
+            "name": "Milk",
+            "items": [ {
+               "path": "cursors/pointer.cur",
+               "type": "POINTER"
+            },
+            { "path": "cursors/hand.cur", "type": "HAND" }
+            ],
+            "name": "Milk",
+            "preview": "cursors/Icon.png"
+            } ],
+            "fonts": [ {
+                "body": {
+                "name": "Milk",
+                "variants": [ {
+                    "path": "font/cour.ttf"
+                } ]
+                },
+                "id": "0",
+                "name": "Milk"
+            } ]
+        },
+        "schema_version": 2
+    },
+    "version": "1.0"
+}
